@@ -1,6 +1,6 @@
 # Mapa de acidentes de São Paulo
 
-> Projeto final da disciplina de **Organização e Recuperação da Informação** — Ciências da Computação, UFSCar.
+> Projeto final da disciplina de **Organização e Recuperação da Informação** — Ciência da Computação, UFSCar.
 
 Visualização interativa de acidentes de trânsito no estado de São Paulo usando uma **QuadTree** como índice espacial. O backend serve dados reais por _bounding box query_; o frontend renderiza os pontos em um mapa Leaflet com _overlay_ da grade da árvore.
 
