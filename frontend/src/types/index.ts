@@ -1,3 +1,5 @@
+import type { LatLngTuple } from "leaflet";
+
 export interface VehicleCounts {
   pedestre:  number;
   bicicleta: number;
@@ -29,6 +31,11 @@ export interface BoundaryNode {
   w:     number;
   h:     number;
   depth: number;
+}
+
+export interface Selection {
+  sw: LatLngTuple;
+  ne: LatLngTuple;
 }
 
 // Matches GET /api/stats response
