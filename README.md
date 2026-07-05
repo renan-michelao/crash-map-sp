@@ -16,14 +16,14 @@ Visualização interativa de acidentes de trânsito no estado de São Paulo usan
 
 1. Clone esse repositório:
 ```bash
-  git clone https://github.com/joaovitorssilva/crash-map
+  git clone https://github.com/renan-michelao/crash-map-sp
 ```
 
 2. Inicie o Backend
 ```bash
 cd backend
 pnpm install
-pnpm dev        # http://localhost:3001
+pnpm dev        
 ```
 
 3. Frontend (outro terminal)
