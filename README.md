@@ -8,8 +8,8 @@ Visualização interativa de acidentes de trânsito no estado de São Paulo usan
 
 | Camada     | Tecnologia                                          |
 | ---------- | ---------------------------------------------------- |
-| Backend    | Node.js, Express 5, TypeScript                       |
-| Frontend   | React 19, Vite 8, Tailwind CSS 4, Leaflet            |
+| Backend    | Node.js, Express, TypeScript                       |
+| Frontend   | React, Vite 8, Tailwind CSS, Leaflet            |
 | Dados      | CSV com coordenadas de acidentes (SP)                |
 
 ## Getting Started
